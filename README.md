@@ -22,8 +22,8 @@
 파일 짝·스키마·개인정보 노출을 점검하는 AI 학습데이터 검수 도구. **2026 NIA 사내 AX 공모전 1등**을 받았으며, 의미 정확성 평가를 위한 **NIA LLM Judge** 통합을 설계했습니다.  
 `FastAPI` `CLI` `Data Validation` `LLM-as-a-Judge`
 
-**M8 Agent Ecosystem**  
-집 미니PC에서 24시간 도는 개인 에이전트 생태계. 공용 명령 허브, 원격 제어 패널, 구독형 AI 웹 브리지, 개인 도메인([jdeepfish.com](https://jdeepfish.com)) 서버를 직접 설계·운영합니다.  
+**Multi-Agent Orchestration Platform**  
+온프레미스 노드 기반의 멀티 에이전트 오케스트레이션 아키텍처. 공용 명령 허브, 세션 메모리 관리, 웹 AI 통합 브리지 및 자체 호스팅 자동화 파이프라인을 설계·운영합니다.  
 `Multi-Agent` `Orchestration` `MCP` `Self-hosting`
 
 **AI Paper Vaper**  
@@ -60,6 +60,5 @@ LLM Judge의 평가 근거와 신뢰도 · 에이전트 오케스트레이션 ·
 
 ## Contact
 
-[![Website](https://img.shields.io/badge/Website-0A6865?style=flat-square&logo=googlechrome&logoColor=white)](https://jdeepfish.com)
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/yjyjyjcho)
 [![Email](https://img.shields.io/badge/Email-315C9A?style=flat-square)](mailto:yjyjyjcho@naver.com)
