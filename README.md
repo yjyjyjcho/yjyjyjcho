@@ -19,7 +19,7 @@
 ## Featured Projects
 
 **AI-Hub Lens**  
-파일 짝·스키마·개인정보 노출을 점검하는 AI 학습데이터 검수 도구. **2026 NIA 사내 AX 공모전 1등**을 받았으며, 의미 정확성 평가를 위한 **NIA LLM Judge** 통합을 설계했습니다.  
+AI 학습용 데이터의 파일 짝·스키마·개인정보(PII) 노출을 자동 점검하는 검수 도구. 의미 정확성 평가를 위한 **LLM-as-a-Judge** 파이프라인 통합을 설계했습니다.  
 `FastAPI` `CLI` `Data Validation` `LLM-as-a-Judge`
 
 **Multi-Agent Orchestration Platform**  
